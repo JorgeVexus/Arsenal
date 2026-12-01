@@ -64,7 +64,7 @@
             "dropdown_options": "",
             "show_variant_label": true,
             "show_variant_images": true,
-            "show_variant_one_available": false,
+            "show_variant_one_available": true,
             "show_unavailable_variants": true,
             "enable_selling_plans": true,
             "show_selected_variant_images": true,
