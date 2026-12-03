@@ -45,11 +45,20 @@
     }
   }
 
-  .ethics-info h2 {
+    .ethics-info h2 {
     margin-top: 0;
-    font-size: clamp(24px, 5vw, 40px);
-    line-height: 1.1;
+    font-size: clamp(18px, 3.8vw, 28px);
+    line-height: 1.2;
     color: {{ section.settings.heading_color }};
+    hyphens: none;
+    -webkit-hyphens: none;
+    word-break: normal;
+    overflow-wrap: normal;
+  }
+
+  .ethics-heading-line {
+    display: block;
+    white-space: nowrap;
   }
 
   .ethics-info .description {
