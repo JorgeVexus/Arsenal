@@ -14,7 +14,9 @@
       "disabled": true,
       "settings": {
         "hide_mobile": false,
-        "back_button": false
+        "back_button": false,
+        "margin_top": 50,
+        "margin_top_mobile": 25
       }
     },
     "main-page": {
@@ -50,7 +52,7 @@
       "settings": {
         "heading": "Canal de Denuncias y Ética",
         "description": "<p>Bienvenido a nuestro canal de denuncias y ética. Aquí puedes reportar cualquier comportamiento inapropiado, violación de políticas o preocupaciones éticas de manera confidencial.</p>",
-        "image": "shopify://shop_images/img-3.jpg",
+        "image": "shopify://shop_images/Buzon_confidencial_con_logo_ARSENAL.png",
         "features_text": "<p><strong>Todas las quejas y sugerencias serán tratadas de manera confidencial y se investigarán adecuadamente.</strong></p><p>Gracias por su colaboración para mejorar nuestras políticas y prácticas. Su aportación es valiosa para nosotros.</p>",
         "label_name": "Nombre",
         "placeholder_name": "Escribe tu nombre",
